@@ -1,4 +1,6 @@
-Welcome to the Mycellium Resource Pack wiki! Here you can find documentation for the changes made by this resource pack from vanilla.
+Welcome to the Mycellium Resource Pack wiki!
+
+Here you can find documentation for the changes made by this resource pack from vanilla.
 
 Page Template:
 ```
